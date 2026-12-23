@@ -47,6 +47,23 @@
                 "pages": [
                   "ro/index"
                 ]
+              },
+              {
+                "group": "Organizație",
+                "pages": [
+                  "ro/organization/employees",
+                  "ro/organization/departments-and-positions",
+                  "ro/organization/job-families"
+                ]
+              },
+              {
+                "group": "Salarizare",
+                "pages": [
+                  "ro/fair-pay/pay-ranges",
+                  "ro/fair-pay/positions",
+                  "ro/fair-pay/pay-plans",
+                  "ro/fair-pay/market-data"
+                ]
               }
             ]
           }
@@ -63,6 +80,23 @@
                 "group": "Getting started",
                 "pages": [
                   "en/index"
+                ]
+              },
+              {
+                "group": "Organization",
+                "pages": [
+                  "en/organization/employees",
+                  "en/organization/departments-and-positions",
+                  "en/organization/job-families"
+                ]
+              },
+              {
+                "group": "Fair Pay",
+                "pages": [
+                  "en/fair-pay/pay-ranges",
+                  "en/fair-pay/positions",
+                  "en/fair-pay/pay-plans",
+                  "en/fair-pay/market-data"
                 ]
               }
             ]
