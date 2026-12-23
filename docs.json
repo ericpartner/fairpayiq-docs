@@ -1,0 +1,74 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "FairPayIQ",
+  "colors": {
+    "primary": "#E42536",
+    "light": "#ED2738",
+    "dark": "#0F1623"
+  },
+  "logo": {
+    "light": "/images/brand/fairpayiq-logo-light.png",
+    "dark": "/images/brand/fairpayiq-logo-dark.png",
+    "href": "https://fairpayiq.eu"
+  },
+  "favicon": "/images/brand/fairpayiq-favicon.png",
+  "appearance": {
+    "default": "light",
+    "strict": false
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0F1623"
+    }
+  },
+  "fonts": {
+    "family": "Inter"
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "claude"
+    ]
+  },
+  "navigation": {
+    "languages": [
+      {
+        "language": "ro",
+        "tabs": [
+          {
+            "tab": "Ghid",
+            "groups": [
+              {
+                "group": "Primii pași",
+                "pages": [
+                  "ro/index"
+                ]
+              }
+            ]
+          }
+        ],
+        "default": true
+      },
+      {
+        "language": "en",
+        "tabs": [
+          {
+            "tab": "Guide",
+            "groups": [
+              {
+                "group": "Getting started",
+                "pages": [
+                  "en/index"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
