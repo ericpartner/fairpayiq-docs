@@ -64,6 +64,12 @@
                   "ro/fair-pay/pay-plans",
                   "ro/fair-pay/market-data"
                 ]
+              },
+              {
+                "group": "Prețuri",
+                "pages": [
+                  "ro/concepts/pricing"
+                ]
               }
             ]
           }
@@ -97,6 +103,12 @@
                   "en/fair-pay/positions",
                   "en/fair-pay/pay-plans",
                   "en/fair-pay/market-data"
+                ]
+              },
+              {
+                "group": "Pricing",
+                "pages": [
+                  "en/concepts/pricing"
                 ]
               }
             ]
